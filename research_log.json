@@ -1,52 +1,50 @@
 [
   {
-    "title": "Sub-Riemannian Distances on Lie Groups: Tangent Asymptotics and Hermitian Matrix Formulas",
+    "title": "Discrete FUP for Cantor sets in higher dimension",
     "authors": [
-      "Wolfram Bauer",
-      "Zhicheng Han",
-      "Zhipeng Yang"
+      "Zhirui Li",
+      "Hong Zhang"
     ],
-    "summary": "Let $d_{\\mathrm{SR}}$ be the Carnot--Carathéodory distance associated with a two-step Lie pair and let $d_0$ be the distance on its nilpotent tangent group. For compact Lie pairs we prove, locally uniformly in $(X,Z)$, \\[ d_{\\mathrm{SR}}\\!\\left(e,\\exp(rX+r^2Z)\\right)^2 =r^2d_0(e,(X,Z))^2+O(r^3). \\] For symmetric pairs, the remainder improves to $O(r^4)$. This order is sharp in general, and the estimate remains uniform at cut points, abnormal endpoints, and points where the tangent endpoint map changes rank. If the tangent minimizer is unique, the endpoint differential is onto, and the constrained Hessian is coercive, we determine the coefficient of $r^4$ with remainder $O(r^6)$. For block subgroups of $\\mathrm{SU}(N)$, we express the vertical squared distance on the tangent group as the attained minimum of a finite-dimensional functional on Hermitian matrices subject to linear constraints on their partial traces. Every minimizer gives a minimizing loop represented by a trigonometric polynomial. For one $m$-dimensional block and $q$ scalar blocks, the coefficient has weights $\\lceil j/q\\rceil$ and reduces to a trace norm formula when $q\\ge\\lfloor m/2\\rfloor$.",
-    "link": "https://arxiv.org/abs/2611.31447v1",
-    "published": "2026-11-23T19:24:02Z"
+    "summary": "We prove that a self-similar Cantor set in $\\mathbb{Z}_{N_1}\\times \\mathbb{Z}_{N_2}\\times \\cdots \\mathbb{Z}_{N_n}$ has a fractal uncertainty principle if and only if it does not contain a pair of orthogonal affine subspaces. This is a generalization of results of Cohen and Jin-Zhang-Zhang to the higher-dimensional case $n\\geq 3$. The main new ingredient compared to these two works is a method in counting torsion points, using input from Martinez. Our result has natural applications to open quantum systems.",
+    "link": "https://arxiv.org/abs/2612.01951v1",
+    "published": "2026-12-01T14:46:32Z"
   },
   {
-    "title": "Rational extensions of the Ornstein-Uhlenbeck process",
+    "title": "Stability of Laguerre-Hahn Forms under Rational Spectral Transformations and their Compositions",
     "authors": [
-      "Alexey Kuznetsov",
-      "Minjian Yuan"
+      "Mohamed Khalfallah",
+      "Zélia da Rocha"
     ],
-    "summary": "We introduce and classify rational extensions of the Ornstein-Uhlenbeck process that are solvable by polynomials. These diffusions are closely related to exceptional Hermite polynomials and rational extensions of the quantum harmonic oscillator. We obtain explicit formulas for their transition densities, fundamental solutions and Green functions. We also show that each such diffusion can be constructed from killed Brownian motion by a finite sequence of Darboux transformations followed by a Doob $h$-transform. Finally, we derive an explicit formula for the connection polynomials in the generalized Mehler formula and use it to prove several conjectures concerning these polynomials.",
-    "link": "https://arxiv.org/abs/2611.31075v1",
-    "published": "2026-11-23T17:28:14Z"
+    "summary": "In this paper, we study the stability of Laguerre-Hahn forms under rational spectral transformations. We derive explicit formulas for the polynomial coefficients of the Riccati differential equation satisfied by the transformed Stieltjes function. Our approach is based on a matrix representation of rational spectral transformations, which provides a unified treatment of several transformations of forms and their successive compositions. As a consequence, we obtain explicit results for associated, co-recursive, perturbed, inverse, Christoffel, and Geronimus transformations, as well as for modifications involving Dirac masses and their derivatives. We also examine the preservation of the semiclassical character under suitable transformations. The proposed method is systematized in an algorithm implemented in {\\it Mathematica$^{\\circledR}$} for the symbolic computation of the transformed Riccati coefficients. As applications, we use this algorithm to determine explicitly the Riccati equations associated with rational spectral transformations of classical Bessel form and Laguerre-Hahn form of class 0 analogous to Bessel Case~1.",
+    "link": "https://arxiv.org/abs/2612.00685v1",
+    "published": "2026-12-01T01:30:11Z"
   },
   {
-    "title": "Two-Dimensional Local Smoothing in Noncommutative Spaces and Its Applications",
+    "title": "Characterisation of Rate-Preserving Perturbations of First-Order Sublinear Differential Equations",
     "authors": [
-      "Xudong Lai",
-      "Siyu Liu"
+      "John A. D. Appleby",
+      "Subham Pal"
     ],
-    "summary": "We prove local smoothing for planar half-waves with coefficients in a semifinite tracial von Neumann algebra $M$. For $N\\ge2$ and $P_N=ψ(|D|/N)$ with $ψ\\in C_c^\\infty((1/2,2))$, we obtain $\\|e^{it|D|}P_N f\\|_{L^4([1,2]\\times\\mathbb{R}^2;L^4(M))}\\le C_ψ\\sqrt{\\log(2+N)}\\|f\\|_{L^4(\\mathbb{R}^2;L^4(M))}$ uniformly in $M$ and its trace. Pairing the Dirichlet energies for $M$ and its opposite algebra cancels a determinant contribution that can have either sign. At $p=4$, summation over frequency annuli gives local smoothing for every Sobolev order $s>0$. Interpolating the annular estimates before summation gives spacetime $L^p$ bounds for $2\\le p\\le\\infty$ and Sobolev orders $s>σ(p)=\\max\\{0,1/2-2/p\\}$, as well as logarithmically weighted bounds at $s=σ(p)$ for $2<p<\\infty$. The finite-$p$ bounds transfer to quantum tori and generalized Moyal planes, answering the question of Hong, Lai and Wang about the range $s>σ(p)$ for $2<p<\\infty$ on generalized Moyal planes. For $1<p<\\infty$ and complex $α$ with $\\operatorname{Re}α>\\max\\{2/p-1,1/p-1/2,-1/p\\}$, we prove maximal inequalities over all radii for generalized circular means on the plane, quantum tori and generalized Moyal planes. For an action $β$ of $\\mathbb{R}^2$ on $M$ by normal trace-preserving $*$-automorphisms with norm-continuous $L^p$ orbits, the orbit mean $A_{t,β}^αx$ converges bilaterally almost uniformly to $πx/Γ(1+α)$ as $t\\downarrow0$ for every $x\\in L^p(M)$. We also obtain estimates for truncated cone multipliers on three-dimensional Euclidean and quantum Euclidean spaces, and full-radius row and column bounds for Stein's square function on the plane, quantum tori and generalized Moyal planes.",
-    "link": "https://arxiv.org/abs/2611.30520v1",
-    "published": "2026-11-23T11:38:03Z"
+    "summary": "We study positive solutions of $x'(t)=-f(x(t))+g(t)$, where $g$ is a nonnegative forcing and $f$ is sublinear at zero. The unperturbed equation has a non-hyperbolic stable equilibrium, and its decay is described by the escape-time transform $F(x)=\\int_x^1 f(u)^{-1}\\,du$. We characterise preservation of this decay rate through the condition $F(x(t))/t\\to1$. When the transformed nonlinearity $\\varphi=f\\circ F^{-1}$ is weakly asymptotic preserving (WAP), we prove necessary and sufficient conditions on $g$: a Cesàro condition, an equivalent finite-window integral condition, and, under a two-sided elasticity hypothesis, an equivalent tail-integral condition. We also characterise simultaneous preservation of the asymptotic behaviour of the solution and its derivative. The proofs use two Cesàro--Tauberian equivalences for monotone functions. Finally, we give checkable sufficient conditions for WAP in terms of $Q=ff''/(f')^2$ and construct examples showing how the characterisation changes when the structural hypotheses fail.",
+    "link": "https://arxiv.org/abs/2611.41564v1",
+    "published": "2026-11-30T16:32:10Z"
   },
   {
-    "title": "Differential equations for Macdonald's hypergeometric series via Dunkl operators of type A",
+    "title": "On a factorization of Stokes matrices at a third order pole via isomonodromy deformation",
     "authors": [
-      "Fan Liu"
+      "Xiaomeng Xu"
     ],
-    "summary": "We solve an eigenvalue problem for a family of trigonometric Dunkl operators depending on a parameter, extending the result of Ref.[16] to the case of a general parameter. We introduce families of nonsymmetric W-type operators closely related to Dunkl operators and analyze their algebraic structure, various representations and symmetrization. We then use these operators to characterize non-symmetric Macdonald's hypergeometric series introduced in Ref.[5] and recover several known results. These results suggest a direct connection between Macdonald's hypergeometric series and Dunkl operators.",
-    "link": "https://arxiv.org/abs/2611.29289v1",
-    "published": "2026-11-22T07:20:50Z"
+    "summary": "We study the Stokes matrices of meromorphic $n\\times n$ linear systems of ordinary differential equations with a third order pole and skew-Hermitian coefficients. Along a one parameter isomonodromy deformation, we prove that the coefficient matrices admit regularized limits as the deformation parameter tends to infinity. In this limit, the original system degenerates on different scales into a system with a pole of order two and a family of explicitly solvable $2\\times 2$ systems. Our main result expresses the Stokes matrices of the original system in terms of those of the limiting systems.",
+    "link": "https://arxiv.org/abs/2611.41194v1",
+    "published": "2026-11-30T13:44:16Z"
   },
   {
-    "title": "Vector Lyapunov-Krasovsky functionals, higher derivatives of Lyapunov-Krasovsky functionals and boundedness of solutions of functional-differential equations of retarded type",
+    "title": "Vitrify Exact Learning: Gems, Issue 1 (November 2026)",
     "authors": [
-      "K. S. Lapin",
-      "S. V. Lapin"
+      "Benedict W. J. Irwin"
     ],
-    "summary": "In present paper, for functional-differential equations of retarded type, the method of vector Lyapunov-Krasovsky functionals and the method of higher derivatives of Lyapunov-Krasovsky functionals are developed. On the basis of this methods, sufficient conditions for various types of uniform boundedness of solutions and sufficient conditions for various types of ultimate-uniform boundedness of solutions are obtained.",
-    "link": "https://arxiv.org/abs/2611.28714v1",
-    "published": "2026-11-21T10:17:16Z"
+    "summary": "Vitrify Exact Learning takes numerical values of a function and returns the linear differential equation with polynomial coefficients that annihilates it, with exact coefficients, together with the closed form that matches the values. This paper collects results obtained with it, and with integer relation searches (PSLQ) where stated, during November 2026, for which a search of the literature did not find the result. They are: a fourth-order differential equation, a partial differential equation and Appell, Kampé de Fériet and Horn forms for the density of the distance between two random points in an ellipse; the PBE exchange energy of the hydrogen atom in terms of the trilogarithm; the short-range (erf-attenuated) LDA exchange energy of the hydrogen atom as a $_5F_5$, and of every density $n_0 e^{-a r^p}$ with $3/p$ a whole number as a $_{j+2}F_{j+2}$; the second column of the Broadhurst-Roberts determinant of six-Bessel moments at level 24 as Eichler integrals of a weakly holomorphic modular form; exact states of a harmonic trap with soft Coulomb and Lorentzian terms; and the period of the planar $L_p$ dual Minkowski problem as a Fox $H$ and Meijer $G$ function. A second part reports known results that were recovered from numbers alone, and the errors in published sources that the comparison found: a misprinted coefficient in a four-loop banana equation, one wrong parameter in each of four closed forms for three-dimensional lattice Green functions, and a series expansion of the ellipse density that does not converge to it. Every identity is a numerical check, stated with the number of digits to which it holds; none is proved here.",
+    "link": "https://arxiv.org/abs/2611.38958v1",
+    "published": "2026-11-28T16:29:44Z"
   }
 ]
