@@ -1,5 +1,34 @@
 [
   {
+    "title": "Finite orthogonal polynomial systems on the paraboloid",
+    "authors": [
+      "Hasan Özkan Çetin",
+      "Rabia Aktaş Karaman"
+    ],
+    "summary": "The primary objective of this work is to define finite orthogonal polynomials on the paraboloid and its boundary. We introduce two classes of finite orthogonal polynomials on the solid paraboloid, deducing their corresponding differential equations alongside their recurrence formulas. Moreover, we show that under a suitable limit scaling, one of these families is transformed into the Laguerre polynomials on the paraboloid. Likewise, two families of finite orthogonal polynomials are constructed on the surface of the paraboloid, and their specific characteristics are investigated.",
+    "link": "https://arxiv.org/abs/2612.04194v1",
+    "published": "2026-12-02T17:22:12Z"
+  },
+  {
+    "title": "Carathéodory--Filippov solutions for discontinuous equations with nonlinear boundary conditions",
+    "authors": [
+      "Paula Vázquez-García"
+    ],
+    "summary": "We study second-order ordinary differential equations whose right-hand side may be discontinuous with respect to all its variables, coupled with two general families of nonlinear boundary conditions which include, among others, the periodic, Dirichlet, Neumann and Sturm--Liouville conditions. In the presence of a well-ordered pair of lower and upper solutions satisfying a Nagumo condition, we prove the existence of the least and the greatest Carathéodory--Filippov solutions between them, thus extending previous results for Robin boundary conditions. To this end, we first obtain extremal solutions of the associated differential inclusions by means of shooting arguments, and then we impose local transversality conditions on the discontinuity sets of the nonlinearity, which may depend jointly on the time, the state and its derivative, ensuring that these Filippov solutions are also Carathéodory solutions. We also provide illustrative examples and an extension to functional differential equations with functional boundary conditions.",
+    "link": "https://arxiv.org/abs/2612.03663v1",
+    "published": "2026-12-02T11:39:33Z"
+  },
+  {
+    "title": "Extended Turán Stability of Bessel Polynomials via Wronskians and Generalized Gamma Convolutions",
+    "authors": [
+      "Tony Newton",
+      "Jiang Zeng"
+    ],
+    "summary": "We settle Conjecture~4.5 of Chasse, Grabarek and Visontai (2015) on the weak Hurwitz stability of extended Turán expressions of Bessel polynomials. After removal of the prescribed zero at the origin, every such expression is strictly Hurwitz stable; more precisely, all its nonzero zeros lie in the open disk $|x+1|<1$. We give two proofs: a differential-algebraic proof based on an explicit positive Wronskian and a root-counting homotopy, and a probabilistic proof via multiplicative closure of generalized gamma convolutions. We also obtain an explicit positive Thorin density, a quantitative modulus inequality, and a nonvanishing theorem for modified-Bessel integrals of arbitrary real order and every integrable power of the hyperbolic sine. Further results include a locally uniform large-order limit and a Stieltjes moment representation yielding strong Turán stability.",
+    "link": "https://arxiv.org/abs/2612.03642v1",
+    "published": "2026-12-02T11:25:29Z"
+  },
+  {
     "title": "Discrete FUP for Cantor sets in higher dimension",
     "authors": [
       "Zhirui Li",
@@ -18,33 +47,5 @@
     "summary": "In this paper, we study the stability of Laguerre-Hahn forms under rational spectral transformations. We derive explicit formulas for the polynomial coefficients of the Riccati differential equation satisfied by the transformed Stieltjes function. Our approach is based on a matrix representation of rational spectral transformations, which provides a unified treatment of several transformations of forms and their successive compositions. As a consequence, we obtain explicit results for associated, co-recursive, perturbed, inverse, Christoffel, and Geronimus transformations, as well as for modifications involving Dirac masses and their derivatives. We also examine the preservation of the semiclassical character under suitable transformations. The proposed method is systematized in an algorithm implemented in {\\it Mathematica$^{\\circledR}$} for the symbolic computation of the transformed Riccati coefficients. As applications, we use this algorithm to determine explicitly the Riccati equations associated with rational spectral transformations of classical Bessel form and Laguerre-Hahn form of class 0 analogous to Bessel Case~1.",
     "link": "https://arxiv.org/abs/2612.00685v1",
     "published": "2026-12-01T01:30:11Z"
-  },
-  {
-    "title": "Characterisation of Rate-Preserving Perturbations of First-Order Sublinear Differential Equations",
-    "authors": [
-      "John A. D. Appleby",
-      "Subham Pal"
-    ],
-    "summary": "We study positive solutions of $x'(t)=-f(x(t))+g(t)$, where $g$ is a nonnegative forcing and $f$ is sublinear at zero. The unperturbed equation has a non-hyperbolic stable equilibrium, and its decay is described by the escape-time transform $F(x)=\\int_x^1 f(u)^{-1}\\,du$. We characterise preservation of this decay rate through the condition $F(x(t))/t\\to1$. When the transformed nonlinearity $\\varphi=f\\circ F^{-1}$ is weakly asymptotic preserving (WAP), we prove necessary and sufficient conditions on $g$: a Cesàro condition, an equivalent finite-window integral condition, and, under a two-sided elasticity hypothesis, an equivalent tail-integral condition. We also characterise simultaneous preservation of the asymptotic behaviour of the solution and its derivative. The proofs use two Cesàro--Tauberian equivalences for monotone functions. Finally, we give checkable sufficient conditions for WAP in terms of $Q=ff''/(f')^2$ and construct examples showing how the characterisation changes when the structural hypotheses fail.",
-    "link": "https://arxiv.org/abs/2611.41564v1",
-    "published": "2026-11-30T16:32:10Z"
-  },
-  {
-    "title": "On a factorization of Stokes matrices at a third order pole via isomonodromy deformation",
-    "authors": [
-      "Xiaomeng Xu"
-    ],
-    "summary": "We study the Stokes matrices of meromorphic $n\\times n$ linear systems of ordinary differential equations with a third order pole and skew-Hermitian coefficients. Along a one parameter isomonodromy deformation, we prove that the coefficient matrices admit regularized limits as the deformation parameter tends to infinity. In this limit, the original system degenerates on different scales into a system with a pole of order two and a family of explicitly solvable $2\\times 2$ systems. Our main result expresses the Stokes matrices of the original system in terms of those of the limiting systems.",
-    "link": "https://arxiv.org/abs/2611.41194v1",
-    "published": "2026-11-30T13:44:16Z"
-  },
-  {
-    "title": "Vitrify Exact Learning: Gems, Issue 1 (November 2026)",
-    "authors": [
-      "Benedict W. J. Irwin"
-    ],
-    "summary": "Vitrify Exact Learning takes numerical values of a function and returns the linear differential equation with polynomial coefficients that annihilates it, with exact coefficients, together with the closed form that matches the values. This paper collects results obtained with it, and with integer relation searches (PSLQ) where stated, during November 2026, for which a search of the literature did not find the result. They are: a fourth-order differential equation, a partial differential equation and Appell, Kampé de Fériet and Horn forms for the density of the distance between two random points in an ellipse; the PBE exchange energy of the hydrogen atom in terms of the trilogarithm; the short-range (erf-attenuated) LDA exchange energy of the hydrogen atom as a $_5F_5$, and of every density $n_0 e^{-a r^p}$ with $3/p$ a whole number as a $_{j+2}F_{j+2}$; the second column of the Broadhurst-Roberts determinant of six-Bessel moments at level 24 as Eichler integrals of a weakly holomorphic modular form; exact states of a harmonic trap with soft Coulomb and Lorentzian terms; and the period of the planar $L_p$ dual Minkowski problem as a Fox $H$ and Meijer $G$ function. A second part reports known results that were recovered from numbers alone, and the errors in published sources that the comparison found: a misprinted coefficient in a four-loop banana equation, one wrong parameter in each of four closed forms for three-dimensional lattice Green functions, and a series expansion of the ellipse density that does not converge to it. Every identity is a numerical check, stated with the number of digits to which it holds; none is proved here.",
-    "link": "https://arxiv.org/abs/2611.38958v1",
-    "published": "2026-11-28T16:29:44Z"
   }
 ]
