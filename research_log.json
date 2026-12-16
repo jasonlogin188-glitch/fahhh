@@ -1,51 +1,51 @@
 [
   {
-    "title": "Finite orthogonal polynomial systems on the paraboloid",
+    "title": "Kostant convexity and Harish-Chandra integral formula for the Cherednik-Opdam kernel",
     "authors": [
-      "Hasan Özkan Çetin",
-      "Rabia Aktaş Karaman"
+      "Lukas Langen"
     ],
-    "summary": "The primary objective of this work is to define finite orthogonal polynomials on the paraboloid and its boundary. We introduce two classes of finite orthogonal polynomials on the solid paraboloid, deducing their corresponding differential equations alongside their recurrence formulas. Moreover, we show that under a suitable limit scaling, one of these families is transformed into the Laguerre polynomials on the paraboloid. Likewise, two families of finite orthogonal polynomials are constructed on the surface of the paraboloid, and their specific characteristics are investigated.",
-    "link": "https://arxiv.org/abs/2612.04194v1",
-    "published": "2026-12-02T17:22:12Z"
+    "summary": "We obtain the representing measures for the Cherednik-Opdam kernel as the (unique) fixed point of a certain contraction mapping derived from the differential system the kernel satisfies. This provides an alternative proof of the existence of the measures recently obtained by McSwiggen and Sahi without invoking the $q$-degenerations of the theory. Studying this contraction in detail allows us to determine the support of the measures, which is the full convex hull of the Weyl orbit of the spatial parameter, and even to show that these measures are absolutely continuous with respect to the corresponding Lebesgue measure on the supports. In particular, this gives a new proof of Kostant's convexity theorem for spherical functions on Riemannian symmetric spaces of the non-compact type $G/K$ using only reasoning on the maximal abelian subspace $\\mathfrak a$ without invoking further ambient geometry and structure theory.",
+    "link": "https://arxiv.org/abs/2612.22427v1",
+    "published": "2026-12-14T15:06:16Z"
   },
   {
-    "title": "Carathéodory--Filippov solutions for discontinuous equations with nonlinear boundary conditions",
+    "title": "Explicit asymptotic expansion of hypergeometric functions and applications",
     "authors": [
-      "Paula Vázquez-García"
+      "Marc Coulomb"
     ],
-    "summary": "We study second-order ordinary differential equations whose right-hand side may be discontinuous with respect to all its variables, coupled with two general families of nonlinear boundary conditions which include, among others, the periodic, Dirichlet, Neumann and Sturm--Liouville conditions. In the presence of a well-ordered pair of lower and upper solutions satisfying a Nagumo condition, we prove the existence of the least and the greatest Carathéodory--Filippov solutions between them, thus extending previous results for Robin boundary conditions. To this end, we first obtain extremal solutions of the associated differential inclusions by means of shooting arguments, and then we impose local transversality conditions on the discontinuity sets of the nonlinearity, which may depend jointly on the time, the state and its derivative, ensuring that these Filippov solutions are also Carathéodory solutions. We also provide illustrative examples and an extension to functional differential equations with functional boundary conditions.",
-    "link": "https://arxiv.org/abs/2612.03663v1",
-    "published": "2026-12-02T11:39:33Z"
+    "summary": "We write out explicitly in full the asymptotic expansion, in any allowed large sector, of entire hypergeometric functions, including when some parameters are repeated. We begin by writing explicitly the analytic continuation of $_{q+1}F_{q}\\left[ \\genfrac{}{}{0pt}{}{}{};{}\\right]$, then we make explicit, one by one, all the quantities involved in the Fischler-Rivoal 2016 theorem giving the asymptotic expansion of any $E$-function. We specialize it to about ten examples: we recover and generalize known results on classical special functions. We then make explicit the asymptotic expansion matrix of the hypergeometric differential equation, including when some parameters are repeated. We invert this matrix by factorizing it into a product of 8 matrices, which allows us to obtain explicitly the Borel-Laplace summations of hypergeometric divergent series and the Stokes matrices of all anti-Stokes directions associated with the hypergeometric differential equation.",
+    "link": "https://arxiv.org/abs/2612.22420v1",
+    "published": "2026-12-14T15:03:04Z"
   },
   {
-    "title": "Extended Turán Stability of Bessel Polynomials via Wronskians and Generalized Gamma Convolutions",
+    "title": "Paley--Wiener extremals via conformal maps",
     "authors": [
-      "Tony Newton",
-      "Jiang Zeng"
+      "Joaquim Ortega-Cerdà",
+      "Danylo Radchenko",
+      "Kristian Seip"
     ],
-    "summary": "We settle Conjecture~4.5 of Chasse, Grabarek and Visontai (2015) on the weak Hurwitz stability of extended Turán expressions of Bessel polynomials. After removal of the prescribed zero at the origin, every such expression is strictly Hurwitz stable; more precisely, all its nonzero zeros lie in the open disk $|x+1|<1$. We give two proofs: a differential-algebraic proof based on an explicit positive Wronskian and a root-counting homotopy, and a probabilistic proof via multiplicative closure of generalized gamma convolutions. We also obtain an explicit positive Thorin density, a quantitative modulus inequality, and a nonvanishing theorem for modified-Bessel integrals of arbitrary real order and every integrable power of the hyperbolic sine. Further results include a locally uniform large-order limit and a Stieltjes moment representation yielding strong Turán stability.",
-    "link": "https://arxiv.org/abs/2612.03642v1",
-    "published": "2026-12-02T11:25:29Z"
+    "summary": "For $0<p<\\infty$, $\\varphi_p$ denotes a function of minimal $L^p$ integral among all entire functions of exponential type at most $π$ taking the value $1$ at the origin. As in earlier work on these extremal functions, we start from the ansatz that the positive zeros $τ_n$ of $\\varphi_p$ are close to $n+1/p-1/2$. Using in addition a first variation from a previous paper, we deduce a differential equation which reveals that $\\varphi_p$ determines a conformal map $Ψ_p$ of the upper half-plane whose image is explicitly described and depends only on $p$ and the $L^p$ integral of $\\varphi_p$. This shows that $\\varphi_p$ is unique and even for all $p>0$. We use a reflection argument on the image of $Ψ_p$ to prove that $p\\mapsto p\\|\\varphi_p\\|_p^p $ is strictly increasing on $(0,\\infty)$. The image of the analogous conformal map $Υ_p$ built from $|\\sinπx|^p$ in place of $x^2|\\varphi_p(x)|^p$ coincides with that of $Ψ_p$ in a half-plane, a fact implying that $(Υ_p^{-1}Ψ_p)(τ_n) = n$. We use the function $Υ^{-1}_pΨ_p$ to continue the Fourier transform $\\widehat{\\varphi}_p(ξ)=\\int_{\\mathbb R} \\varphi_p(x) e^{-iξx} \\mathrm d x$ analytically, so that $\\widehat{\\varphi}_p(ξ)(π^2-ξ^2)^{1-2/p}$ extends analytically to the strip $-3π< \\operatorname{Re} ξ< 3π$ ; if $2/p$ is an integer, this function extends further to an entire function of exponential type. In addition, we deduce an odd asymptotic expansion of \\(τ_n\\) in powers of $(n+1/p-1/2)^{-1}$. The radius of convergence of this series is 0 unless $2/p$ is an integer. In the latter case, with $p\\le 1$, the domain of convergence is the closed disc $|z|\\le 2p/(2-p)$.",
+    "link": "https://arxiv.org/abs/2612.21879v1",
+    "published": "2026-12-14T10:03:53Z"
   },
   {
-    "title": "Discrete FUP for Cantor sets in higher dimension",
+    "title": "Bourgain's conjecture for the two-torus via Vojta's height inequality",
     "authors": [
-      "Zhirui Li",
-      "Hong Zhang"
+      "Lin Zhang",
+      "Wei Zhang"
     ],
-    "summary": "We prove that a self-similar Cantor set in $\\mathbb{Z}_{N_1}\\times \\mathbb{Z}_{N_2}\\times \\cdots \\mathbb{Z}_{N_n}$ has a fractal uncertainty principle if and only if it does not contain a pair of orthogonal affine subspaces. This is a generalization of results of Cohen and Jin-Zhang-Zhang to the higher-dimensional case $n\\geq 3$. The main new ingredient compared to these two works is a method in counting torsion points, using input from Martinez. Our result has natural applications to open quantum systems.",
-    "link": "https://arxiv.org/abs/2612.01951v1",
-    "published": "2026-12-01T14:46:32Z"
+    "summary": "For every $1\\le p<\\infty$ we prove the estimate $\\|F\\|_p\\le C_p\\|F\\|_2$ for all Laplace eigenfunctions $F$ on the standard flat two-torus, with $C_p$ independent of the eigenvalue. This proves Bourgain's conjecture for arbitrary complex Fourier coefficients. We apply the empty-boundary case of Vojta's height inequality proved by OpenAI to obtain a finite covering theorem for nondegenerate zero sums on a lattice circle. The hypotheses on prime support involve only ratios among all but two of the summands. We prove the covering theorem by comparing logarithmic differentials on fiber powers. To pass from the cover to the moment estimate, we select valuation thresholds by a penalized entropy argument and use orthogonality in the sum of the two free summands.",
+    "link": "https://arxiv.org/abs/2612.21341v1",
+    "published": "2026-12-14T02:10:06Z"
   },
   {
-    "title": "Stability of Laguerre-Hahn Forms under Rational Spectral Transformations and their Compositions",
+    "title": "Endpoint Curved Kakeya--Brascamp--Lieb Inequalities and Low Regularity",
     "authors": [
-      "Mohamed Khalfallah",
-      "Zélia da Rocha"
+      "Yuming He",
+      "Changbiao Jian"
     ],
-    "summary": "In this paper, we study the stability of Laguerre-Hahn forms under rational spectral transformations. We derive explicit formulas for the polynomial coefficients of the Riccati differential equation satisfied by the transformed Stieltjes function. Our approach is based on a matrix representation of rational spectral transformations, which provides a unified treatment of several transformations of forms and their successive compositions. As a consequence, we obtain explicit results for associated, co-recursive, perturbed, inverse, Christoffel, and Geronimus transformations, as well as for modifications involving Dirac masses and their derivatives. We also examine the preservation of the semiclassical character under suitable transformations. The proposed method is systematized in an algorithm implemented in {\\it Mathematica$^{\\circledR}$} for the symbolic computation of the transformed Riccati coefficients. As applications, we use this algorithm to determine explicitly the Riccati equations associated with rational spectral transformations of classical Bessel form and Laguerre-Hahn form of class 0 analogous to Bessel Case~1.",
-    "link": "https://arxiv.org/abs/2612.00685v1",
-    "published": "2026-12-01T01:30:11Z"
+    "summary": "We prove the endpoint curved multilinear Kakeya inequality conjectured by Tao. More generally, we prove a Kakeya--Brascamp--Lieb inequality for families of uniformly nondegenerate $C^{1,1}$ submersions whose differentials have uniformly bounded Lipschitz norms and Brascamp--Lieb constants. The proof uses optimal transport and an estimate for the integral of a Hessian determinant along a fibre. For $n\\ge3$ we construct a counterexample under first derivative bounds alone, even for smooth curves with tangents in arbitrarily narrow fixed cones.",
+    "link": "https://arxiv.org/abs/2612.20799v1",
+    "published": "2026-12-13T14:14:39Z"
   }
 ]
