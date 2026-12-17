@@ -1,5 +1,15 @@
 [
   {
+    "title": "A Proof of a Conjecture by Loewner and Titus for Real Homogeneous Binary Forms",
+    "authors": [
+      "Hristo Sendov",
+      "Ao Shen"
+    ],
+    "summary": "For $β_1, \\ldots, β_d \\in \\C$ with $\\abs{β_j} < 1$, we consider the differential operator $$ \\mathcal{B} \\Def \\prod_{j=1}^d (\\partial_z + β_j \\partial_{\\overline{z}}). $$ We show that for every real homogeneous polynomial $U$ on $\\R^2$ of degree $n \\geq 2d - 1$, such that $\\mathcal{B}U$ is nonzero on the unit circle, we have \\begin{equation} \\label{2026-12-09-mainineq} \\operatorname{ind} (\\mathcal{B}U) \\geq b(U)-d, \\end{equation} where ind is the index of the function at the origin and $b(U)$ is the number of real linear factors of $U$, counted with multiplicities. When $β_j = 0$ for all $j$, Loewner conjectured that the inequality $$ \\operatorname{ind} \\big(\\partial^d_z U\\big) \\geq -d $$ holds for all analytic functions $U$ on $\\R^2$. In \\cite{AndoUmehara2026} it was shown that the latter inequality fails for $C^\\infty$ functions. We show that in the case of homogeneous polynomials on $\\R^2$ the stronger inequality \\eqref{2026-12-09-mainineq} holds.",
+    "link": "https://arxiv.org/abs/2612.25632v1",
+    "published": "2026-12-15T23:38:46Z"
+  },
+  {
     "title": "Kostant convexity and Harish-Chandra integral formula for the Cherednik-Opdam kernel",
     "authors": [
       "Lukas Langen"
@@ -37,15 +47,5 @@
     "summary": "For every $1\\le p<\\infty$ we prove the estimate $\\|F\\|_p\\le C_p\\|F\\|_2$ for all Laplace eigenfunctions $F$ on the standard flat two-torus, with $C_p$ independent of the eigenvalue. This proves Bourgain's conjecture for arbitrary complex Fourier coefficients. We apply the empty-boundary case of Vojta's height inequality proved by OpenAI to obtain a finite covering theorem for nondegenerate zero sums on a lattice circle. The hypotheses on prime support involve only ratios among all but two of the summands. We prove the covering theorem by comparing logarithmic differentials on fiber powers. To pass from the cover to the moment estimate, we select valuation thresholds by a penalized entropy argument and use orthogonality in the sum of the two free summands.",
     "link": "https://arxiv.org/abs/2612.21341v1",
     "published": "2026-12-14T02:10:06Z"
-  },
-  {
-    "title": "Endpoint Curved Kakeya--Brascamp--Lieb Inequalities and Low Regularity",
-    "authors": [
-      "Yuming He",
-      "Changbiao Jian"
-    ],
-    "summary": "We prove the endpoint curved multilinear Kakeya inequality conjectured by Tao. More generally, we prove a Kakeya--Brascamp--Lieb inequality for families of uniformly nondegenerate $C^{1,1}$ submersions whose differentials have uniformly bounded Lipschitz norms and Brascamp--Lieb constants. The proof uses optimal transport and an estimate for the integral of a Hessian determinant along a fibre. For $n\\ge3$ we construct a counterexample under first derivative bounds alone, even for smooth curves with tangents in arbitrarily narrow fixed cones.",
-    "link": "https://arxiv.org/abs/2612.20799v1",
-    "published": "2026-12-13T14:14:39Z"
   }
 ]
