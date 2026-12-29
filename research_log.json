@@ -1,54 +1,56 @@
 [
   {
-    "title": "Higher-Order Bochner Problems on the Unit Circle: Hessenberg--CMV Equivalence and Third-Order Families",
+    "title": "Regularity of multi-parameter Fourier integral operators",
     "authors": [
-      "Jorge A. Borrego-Morell"
+      "Mengmeng Dou",
+      "Zipeng Wang",
+      "Jashu Zhang"
     ],
-    "summary": "We establish the equivalence of the Hessenberg and CMV formulations of Bochner's problem on the unit circle for normalized quasi-definite Hermitian Laurent functionals at arbitrary finite order. For degree-dependent coefficients, we obtain an explicit order-preserving bijection between the corresponding admissible differential operators. In the fixed-coefficient case, both formulations characterize the Lebesgue functional, and the common differential eigenoperators are precisely the nonconstant polynomials in the Euler operator, thereby recovering and extending the nonexistence theorem of Gr{ü}nbaum and Vel{á}zquez. We further construct three third-order families with common leading coefficient $z(1-z)(z-c)$, $|c|=1$. The first two arise from point-mass modifications of the circular hypergeometric and Lebesgue measures and admit terminating ${}_3F_2$ representations. The third, corresponding to $c=-1$, is obtained through a quadratic pullback of the circular hypergeometric measure. By equivalence, these families admit corresponding CMV realizations with the same leading coefficient. The degree-dependent Bochner problem on the unit circle thus admits non trivial families of odd minimal order in the degree-preserving class, whereas a common differential eigenoperator for a quasi-definite orthogonal polynomial system on the real line must have even order.",
-    "link": "https://arxiv.org/abs/2612.29077v1",
-    "published": "2026-12-17T16:28:23Z"
+    "summary": "We study a new class of Fourier integral operators defined in ${\\mathbb R}^{\\mathbf N}$. Their symbols are allowed to satisfy a differential inequality with certain multi-parameter characteristic. We prove these operators of order $-{{\\mathbf N}-1\\over2}$ bounded from the classical, atom decomposable ${\\mathbf H}^1$-Hardy space to ${\\mathbf L}^1({\\mathbb R}^{\\mathbf N})$. As a result, we obtain a sharp ${\\mathbf L}^p$-estimate.",
+    "link": "https://arxiv.org/abs/2612.36152v1",
+    "published": "2026-12-22T02:37:31Z"
   },
   {
-    "title": "Differential Characterizations for a class of Sobolev Orthogonal Polynomials on the Unit Circle",
+    "title": "The Bellman function of the Beurling-Ahlfors transform",
     "authors": [
-      "Sourav Majumder",
-      "A. Swaminathan"
+      "Komla Domelevo",
+      "Stefanie Petermichl"
     ],
-    "summary": "In this manuscript, we investigate the differential properties of monic orthogonal polynomials associated with the Sobolev inner product $$ <f,g>_λ = \\int_{\\mathbb{T}}f(z){\\overline{g(z)}}dμ_1(z)+λ\\int_{\\mathbb{T}}f'(z){\\overline{g'(z)}}d μ_2(z), $$ where $λ>0$, and $μ_1$ and $μ_2$ are absolutely continuous probability measures on the unit circle with nonzero, bounded Radon-Nikodym derivatives $w_1$ and $w_2$, respectively. We further assume that $w_2\\in C^1({\\mathbb{T}})$ and that the Carathéodary function associated with $μ_1$ admits an analytic extension outside the unit disc. Under these assumptions, we derive non-homogenous second order differential equations satisfied by the corresponding Sobolev Orthogonal Polynomials and apply them to a class of differential equations on the unit circle. We also investigate the differential operator induced by the Sobolev inner product and formulate the associated differential equation in a weak sense. Using the Lax-Milgram thoerem, we establish the existence and uniqueness of weak solutions. Moreover, we show that the associated sesquilinear form is densely defined, symmetric, positive and closable, thereby yielding a naturally associated positive self-adjoint operator. Finally, we present several examples to illustrate and support our theoretical results.",
-    "link": "https://arxiv.org/abs/2612.28551v1",
-    "published": "2026-12-17T12:36:34Z"
+    "summary": "We determine the sharp integral inequality obtained by adding independent complex constants to a function and its Beurling-Ahlfors transform on the torus. Remarkably, for every $1<p<\\infty$, the resulting Bellman function coincides with the one obtained by Burkholder for differentially subordinate martingales with the same initial values. The main step is to show, using a recent theorem of Agazzi and collaborators, that the least rank-one concave majorant of the Beurling integrand is quasiconcave.",
+    "link": "https://arxiv.org/abs/2612.35448v1",
+    "published": "2026-12-21T18:44:08Z"
   },
   {
-    "title": "Finite free polynomial convolutions from cyclic operators",
+    "title": "A Dirac delta approach to nonlocal boundary value problems for functional differential equations: Green's functions, spectra and constant sign",
     "authors": [
-      "Andrei Martinez-Finkelshtein",
-      "Rafael Morales",
-      "Daniel Perales",
-      "Thomas Wolfs"
+      "Alberto Cabada",
+      "Paula Cambeses-Franco",
+      "Lucía López-Somoza"
     ],
-    "summary": "We develop a general theory of convolutions of polynomials that places the finite free additive and multiplicative convolutions, together with their rectangular, $\\mathfrak{q}$-, finite difference, hypergeometric, and classical differential-operator variants, in a single framework, and leads to new convolutions, including ones naturally involving Jacobi, Laguerre, and Hermite polynomials. The basic object is a cyclic pair $(D,e)$: a linear operator on the polynomials of degree at most $n$ and a cyclic vector. Every polynomial has a unique representation $p=\\hat p(D)e$, and multiplication of the symbols defines a convolution $p\\boxdot q=(\\hat p\\hat q)(D)e$. Conversely, every commutative, associative, bilinear product with an identity and a generator arises from such a cyclic pair. Up to algebra isomorphism, these products are determined by the eigenvalue multiplicities of $D$; their intertwining classes are governed by the characteristic polynomial of $D$; and, for a fixed operator, changes of the convolution identity are described by its commutant. The principal convolutions above realize only two extreme algebraic types: the additive type (a single eigenvalue) and the multiplicative type (a simple spectrum), with arbitrary spectral multiplicities interpolating between them. For cyclic operators preserving the polynomial flag, we obtain a degree-lowering principle: convolution with the identity in the preceding degree is the lowering operator $D-λ_n I$, which is a homomorphism between the convolutions in consecutive degrees. This generalizes the differential, polar-differential, finite difference, and related identities for the classical finite convolutions. Finally, we construct a hybrid finite transform for arbitrary spectral multiplicities that linearizes these convolutions and recovers the known finite $S$- and $R$-transforms as the two extreme cases.",
-    "link": "https://arxiv.org/abs/2612.27843v1",
-    "published": "2026-12-17T03:43:56Z"
+    "summary": "We prove that, after extending the solution by zero, every linear boundary value problem for an $n$-th order functional differential equation with deviating arguments and general linear nonlocal conditions is equivalent to an initial (or final) problem whose right-hand side carries $n$ Dirac delta terms with explicit coefficients, so that the boundary conditions enter only through these coefficients. This also holds when the deviating arguments act on the derivatives of the unknown and fix the corresponding endpoint. Two consequences follow. First, the Green's function of the nonlocal problem is obtained from that of the reference problem through an $n\\times n$ linear system, without auxiliary functions, and the fundamental solutions of the equation are explicit combinations of the derivatives of the reference Green's function with respect to its second variable. Second, for retarded (respectively, advanced) arguments taking values in the interval, the spectrum of any nonlocal problem, also with finite-rank perturbations such as point evaluations or integral terms, is the zero set of an explicit entire function. Combined with a recent characterization of the constant sign of the Green's functions of $(n-k,k)$ problems, this gives the exact endpoints of the corresponding regions for all $k$ at once, from the leading principal minors of a single matrix. Unlike for ordinary differential equations, the eigenvalues of the initial and final problems may be finite and determine these regions, as we show with a pantograph-type equation and a fourth-order equation with a point term.",
+    "link": "https://arxiv.org/abs/2612.35188v1",
+    "published": "2026-12-21T16:46:14Z"
   },
   {
-    "title": "On the Invariant Straight Line Conjecture",
+    "title": "Non-oscillation of gradient trajectories for definable potentials",
     "authors": [
-      "Renhao Tian",
-      "Shiwen Zhang",
-      "Yulin Zhao"
+      "Thang Do",
+      "Arnulf Jentzen",
+      "Benno Kuckuck"
     ],
-    "summary": "Let $α(n)$ denote the maximum number of distinct real invariant straight lines of a real planar polynomial differential system of degree $n$ having only finitely many such lines. The study of $α(n)$ goes back to the \\emph{Invariant Straight Line Conjecture} proposed by Yanqian Ye in the 1980s, and the exact values of $α(n)$ were not known for $n\\geq6$. In this paper, we prove that $α(n)\\leq 3n-3$ for every $n\\geq6$, improving the classical upper bound $3n-1$. Together with previously known lower bounds, we obtain $α(6)=15$, $α(7)=18$, $α(9)=24$, and $α(11)=30$. The proof uses Panov's classification of real projective line arrangements satisfying the Hirzebruch property (\\emph{Geom.\\ Topol.}, 2018) and some arguments on the fixed points of certain rational maps.",
-    "link": "https://arxiv.org/abs/2612.27782v1",
-    "published": "2026-12-17T02:35:37Z"
+    "summary": "In this work we prove that for every o-minimal structure $\\mathcal S$, every $n\\in\\mathbb N$, every open $U\\subseteq\\mathbb R^n$, every $\\mathcal S$-definable $F\\in C^1(U,\\mathbb R)$, every $\\mathcal S$-definable $A\\subseteq U$, every convex $I\\subseteq\\mathbb R$ with nonempty interior, and every $θ\\in C^1(I,U)$ with $θ'=(\\nabla F)\\circθ$ it holds that $θ^{-1}(A)$ is a finite union of convex sets. In other words, in every o-minimal structure we have that every gradient trajectory of a definable $C^1$-potential enters and leaves a definable set at most finitely many times. We note that the gradient trajectory need neither be convergent nor bounded but may escape to infinity. Moreover, the solutions of the gradient flow differential equation are not assumed to be unique. We thereby establish affirmative answers to the definable generalization of the non-oscillation conjecture (also referred to as strong Thom gradient conjecture) as well as to the non-oscillation conjecture at infinity for definable potentials. We also extend our findings from the standard Euclidean metric to a general class of ambient metrics. All results are formalized in Lean 4.",
+    "link": "https://arxiv.org/abs/2612.33902v1",
+    "published": "2026-12-21T03:11:42Z"
   },
   {
-    "title": "A Proof of a Conjecture by Loewner and Titus for Real Homogeneous Binary Forms",
+    "title": "A Farewell to Series: Computing Stokes Constants by Homotopy",
     "authors": [
-      "Hristo Sendov",
-      "Ao Shen"
+      "Inês Aniceto",
+      "Job Feldbrugge",
+      "Christopher J. Howls"
     ],
-    "summary": "For $β_1, \\ldots, β_d \\in \\C$ with $\\abs{β_j} < 1$, we consider the differential operator $$ \\mathcal{B} \\Def \\prod_{j=1}^d (\\partial_z + β_j \\partial_{\\overline{z}}). $$ We show that for every real homogeneous polynomial $U$ on $\\R^2$ of degree $n \\geq 2d - 1$, such that $\\mathcal{B}U$ is nonzero on the unit circle, we have \\begin{equation} \\label{2026-12-09-mainineq} \\operatorname{ind} (\\mathcal{B}U) \\geq b(U)-d, \\end{equation} where ind is the index of the function at the origin and $b(U)$ is the number of real linear factors of $U$, counted with multiplicities. When $β_j = 0$ for all $j$, Loewner conjectured that the inequality $$ \\operatorname{ind} \\big(\\partial^d_z U\\big) \\geq -d $$ holds for all analytic functions $U$ on $\\R^2$. In \\cite{AndoUmehara2026} it was shown that the latter inequality fails for $C^\\infty$ functions. We show that in the case of homogeneous polynomials on $\\R^2$ the stronger inequality \\eqref{2026-12-09-mainineq} holds.",
-    "link": "https://arxiv.org/abs/2612.25632v1",
-    "published": "2026-12-15T23:38:46Z"
+    "summary": "Multidimensional integrals with integrands of the form $e^{i k f(x)}$ are ubiquitously found in optics, quantum mechanics and quantum field theory. The contributions from saddle points of $f$ to the asymptotic representations of these integrals are characterised by so-called adjacency relations and Stokes constants. As we smoothly deform the integral with $k$ (or other parameters), the Stokes constants govern when saddle points turn on and off. Moreover, when integrating over the entire real plane $\\mathbb{R}^n$, the Stokes constants determine which saddle points are relevant, and so contribute to the asymptotic representation of the integral, and which are irrelevant, and so do not. However, finding the Stokes constants is generally computationally expensive, as the Borel--Padé or hyperasymptotic methods require the evaluation of asymptotic series to high orders. In this paper, we propose a simple geometric algorithm to evaluate the Stokes constants between the saddle points of multidimensional exponential integrals with polynomial and rational exponents, without using the asymptotic expansions. Starting from a reference integral, we deform it into the integral of interest by homotopy continuation, and update the signed Stokes constants at the occurrence of higher-order Stokes phenomena.",
+    "link": "https://arxiv.org/abs/2612.30978v1",
+    "published": "2026-12-18T15:33:28Z"
   }
 ]
