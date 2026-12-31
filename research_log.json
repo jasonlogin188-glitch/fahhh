@@ -1,5 +1,35 @@
 [
   {
+    "title": "Algebraic limit cycles of polynomial systems with homogeneous nonlinearities and a star node",
+    "authors": [
+      "Hebai Chen",
+      "Langtao Fang",
+      "Xiang Zhang"
+    ],
+    "summary": "We study planar polynomial differential systems with linear part $λE$ ($λ\\neq 0$) and homogeneous nonlinearities of degree $n>1$. Although these systems form a special class, their dynamics are not yet fully characterized. When $n$ is odd and the angular coefficient never vanishes, we establish two equivalent criteria for the existence of an algebraic limit cycle. The first requires that an associated first-order linear differential equation admit a real rational solution $R$ satisfying $R(0)>0$, while the second is formulated in terms of two coprime positive definite homogeneous polynomials. Consequently, we classify all cubic systems in this family admitting an algebraic limit cycle. Each normal form has a unique hyperbolic algebraic limit cycle whose defining polynomial is irreducible over $\\mathbb{C}$ and has degree $2k+2$, where $k$ is a nonnegative integer. For any fixed odd $n\\geq 3$ and nonzero $λ$, the possible degrees of algebraic limit cycles in this family are precisely the positive even integers that either divide $n-1$ or exceed it. In particular, algebraic limit cycles in this cubic family can have any positive even degree. Thus the degrees of algebraic limit cycles of planar cubic polynomial systems are unbounded.",
+    "link": "https://arxiv.org/abs/2612.47672v1",
+    "published": "2026-12-30T03:33:30Z"
+  },
+  {
+    "title": "Scalar Orthogonal Polynomials for Adjacent Macdonald-Product Weights: Composition Orthogonality and Structural Properties",
+    "authors": [
+      "Sergei Kalmykov",
+      "Vinay Shukla"
+    ],
+    "summary": "We study monic scalar orthogonal polynomials for the weight $W_{α,ν}(x)=x^αρ_ν(x)\\allowbreakρ_{ν+1}(x)$, where $ρ_ν(x)=2x^{ν/2}\\allowbreak K_ν(2\\sqrt x)$. On the maximal domain $α>\\max\\{-1,\\allowbreak-ν-1,\\allowbreak-2ν-2\\}$, we establish composition orthogonality, moment determinacy and polynomial completeness. We prove simultaneous strict zero interlacing with the neighboring square-Macdonald families on their common domain, as well as finite-shift interlacing. In the invariant coordinates $b=α+ν+1$ and $η=(ν+1/2)^2$, every zero increases strictly with $b$ and decreases strictly with $η$, including at zero asymmetry, yielding strictly negative curvature at the reflection-fixed slice. Classical Stieltjes representations of Bessel quotients yield complete Bernstein multipliers; a finite Gram-sign and triangular-factorization argument give strict alternating connection coefficients. The corresponding differential-functional identities imply that every lower-degree coefficient in the Euler expansion is nonzero, with a prescribed alternating sign, also for arbitrary admissible two-order Macdonald products. These results yield norm and Hankel determinant inequalities, a cumulative inequality for recurrence coefficients and explicit quadratic lower bounds on the respective admissibility domains. The connections with known Prudnikov and multiple-orthogonality constructions are also established.",
+    "link": "https://arxiv.org/abs/2612.47150v1",
+    "published": "2026-12-29T18:45:16Z"
+  },
+  {
+    "title": "Defining the Real Line by the Zeros of a Differentially Algebraic Entire Function",
+    "authors": [
+      "Matthew Frank"
+    ],
+    "summary": "We study the entire function $F$ of two variables determined by the linear equation $F_{zz}=(1+x^2)(4F_x-z^2F)+xF$ with $F(x,0)=0$ and $F_z(x,0)=1$, from the point of view of definability over the complex field. $F$ is differentially algebraic and closely related to Weierstrass's sigma function; we call it the lattice sine. For each $x$ the zeros of $F(x,\\cdot)$ form a discrete subgroup of the complex numbers, and every rank-two lattice occurs up to scaling. We deduce two parameter-free definitions of the real line from the zero set of $F$. One uses $F$ only once, along with a predicate for the integers, and becomes universal in infinitary logic; the other is universal in first-order logic. The function, its zero set, and the pair of predicates for the reals and the integers are interdefinable, so $F$ is definable in the complex exponential field if and only if the real line is. Values of $F$ define complex exponentiation existentially, but no term built from exp or other Liouvillian functions of one variable gives $F$.",
+    "link": "https://arxiv.org/abs/2612.47252v1",
+    "published": "2026-12-28T16:30:37Z"
+  },
+  {
     "title": "Regularity of multi-parameter Fourier integral operators",
     "authors": [
       "Mengmeng Dou",
@@ -19,38 +49,5 @@
     "summary": "We determine the sharp integral inequality obtained by adding independent complex constants to a function and its Beurling-Ahlfors transform on the torus. Remarkably, for every $1<p<\\infty$, the resulting Bellman function coincides with the one obtained by Burkholder for differentially subordinate martingales with the same initial values. The main step is to show, using a recent theorem of Agazzi and collaborators, that the least rank-one concave majorant of the Beurling integrand is quasiconcave.",
     "link": "https://arxiv.org/abs/2612.35448v1",
     "published": "2026-12-21T18:44:08Z"
-  },
-  {
-    "title": "A Dirac delta approach to nonlocal boundary value problems for functional differential equations: Green's functions, spectra and constant sign",
-    "authors": [
-      "Alberto Cabada",
-      "Paula Cambeses-Franco",
-      "Lucía López-Somoza"
-    ],
-    "summary": "We prove that, after extending the solution by zero, every linear boundary value problem for an $n$-th order functional differential equation with deviating arguments and general linear nonlocal conditions is equivalent to an initial (or final) problem whose right-hand side carries $n$ Dirac delta terms with explicit coefficients, so that the boundary conditions enter only through these coefficients. This also holds when the deviating arguments act on the derivatives of the unknown and fix the corresponding endpoint. Two consequences follow. First, the Green's function of the nonlocal problem is obtained from that of the reference problem through an $n\\times n$ linear system, without auxiliary functions, and the fundamental solutions of the equation are explicit combinations of the derivatives of the reference Green's function with respect to its second variable. Second, for retarded (respectively, advanced) arguments taking values in the interval, the spectrum of any nonlocal problem, also with finite-rank perturbations such as point evaluations or integral terms, is the zero set of an explicit entire function. Combined with a recent characterization of the constant sign of the Green's functions of $(n-k,k)$ problems, this gives the exact endpoints of the corresponding regions for all $k$ at once, from the leading principal minors of a single matrix. Unlike for ordinary differential equations, the eigenvalues of the initial and final problems may be finite and determine these regions, as we show with a pantograph-type equation and a fourth-order equation with a point term.",
-    "link": "https://arxiv.org/abs/2612.35188v1",
-    "published": "2026-12-21T16:46:14Z"
-  },
-  {
-    "title": "Non-oscillation of gradient trajectories for definable potentials",
-    "authors": [
-      "Thang Do",
-      "Arnulf Jentzen",
-      "Benno Kuckuck"
-    ],
-    "summary": "In this work we prove that for every o-minimal structure $\\mathcal S$, every $n\\in\\mathbb N$, every open $U\\subseteq\\mathbb R^n$, every $\\mathcal S$-definable $F\\in C^1(U,\\mathbb R)$, every $\\mathcal S$-definable $A\\subseteq U$, every convex $I\\subseteq\\mathbb R$ with nonempty interior, and every $θ\\in C^1(I,U)$ with $θ'=(\\nabla F)\\circθ$ it holds that $θ^{-1}(A)$ is a finite union of convex sets. In other words, in every o-minimal structure we have that every gradient trajectory of a definable $C^1$-potential enters and leaves a definable set at most finitely many times. We note that the gradient trajectory need neither be convergent nor bounded but may escape to infinity. Moreover, the solutions of the gradient flow differential equation are not assumed to be unique. We thereby establish affirmative answers to the definable generalization of the non-oscillation conjecture (also referred to as strong Thom gradient conjecture) as well as to the non-oscillation conjecture at infinity for definable potentials. We also extend our findings from the standard Euclidean metric to a general class of ambient metrics. All results are formalized in Lean 4.",
-    "link": "https://arxiv.org/abs/2612.33902v1",
-    "published": "2026-12-21T03:11:42Z"
-  },
-  {
-    "title": "A Farewell to Series: Computing Stokes Constants by Homotopy",
-    "authors": [
-      "Inês Aniceto",
-      "Job Feldbrugge",
-      "Christopher J. Howls"
-    ],
-    "summary": "Multidimensional integrals with integrands of the form $e^{i k f(x)}$ are ubiquitously found in optics, quantum mechanics and quantum field theory. The contributions from saddle points of $f$ to the asymptotic representations of these integrals are characterised by so-called adjacency relations and Stokes constants. As we smoothly deform the integral with $k$ (or other parameters), the Stokes constants govern when saddle points turn on and off. Moreover, when integrating over the entire real plane $\\mathbb{R}^n$, the Stokes constants determine which saddle points are relevant, and so contribute to the asymptotic representation of the integral, and which are irrelevant, and so do not. However, finding the Stokes constants is generally computationally expensive, as the Borel--Padé or hyperasymptotic methods require the evaluation of asymptotic series to high orders. In this paper, we propose a simple geometric algorithm to evaluate the Stokes constants between the saddle points of multidimensional exponential integrals with polynomial and rational exponents, without using the asymptotic expansions. Starting from a reference integral, we deform it into the integral of interest by homotopy continuation, and update the signed Stokes constants at the occurrence of higher-order Stokes phenomena.",
-    "link": "https://arxiv.org/abs/2612.30978v1",
-    "published": "2026-12-18T15:33:28Z"
   }
 ]
